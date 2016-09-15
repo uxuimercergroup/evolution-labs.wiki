@@ -1,7 +1,8 @@
 ### TODO LIST
 ~~- String replace working~~
-- FTP Deploy
 ~~- CONCAT - add injection for header/footer stuff from package.json~~
+
+- FTP Deploy
 - Notify
 - Break GULP file into small versions (watch, uglify, etc...)
  - GULP file efficiencies 
