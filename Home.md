@@ -1,6 +1,5 @@
 ### TODO LIST
 ~~- String replace working~~
-  - https://www.npmjs.com/package/gulp-replace-task
 - FTP Deploy
 - CONCAT - add injection for header/footer stuff from package.json
 - Notify
