@@ -12,3 +12,6 @@
 - MD partial helper is not working, need to fix or find a solution for it
 - Test scripts that run with GULP (maybe later)
 - See if there are any other useful handlebars helpers needed
+##### Goal end of week September 23rd
+---
+Next steps
