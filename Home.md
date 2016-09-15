@@ -1,5 +1,3 @@
-Welcome to the evolution-labs wiki!
-
 ### TODO LIST
 - String replace working
 - FTP Deploy
