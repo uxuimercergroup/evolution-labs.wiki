@@ -3,9 +3,9 @@
 - ~~CONCAT - add injection for header/footer stuff from package.json~~
 - ~~FTP Deploy~~
 - ~~Notify~~
-- Break GULP file into small versions (watch, uglify, etc...)
- - GULP file efficiencies 
- - Need to get require-dir plugin
+- ~~Break GULP file into small versions (watch, uglify, etc...)~~
+ - ~~GULP file efficiencies~~ 
+ - ~~Need to get require-dir plugin~~
 - Gulp newer
 - Bower setup
 - Customize Supercollider template
