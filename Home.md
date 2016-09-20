@@ -6,6 +6,7 @@
 - Break GULP file into small versions (watch, uglify, etc...)
  - GULP file efficiencies 
  - Need to get require-dir plugin
+- Gulp newer
 - Bower setup
 - Customize Supercollider template
 - Make sure partial setup still work (like in current evolution setup)
