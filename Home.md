@@ -19,4 +19,7 @@
 
 ##### Goal end of week September 23rd
 ***
-### Next steps
+- Create plan to convert current evolution to new environment
+
+##### Goal end of week September 30th
+***
