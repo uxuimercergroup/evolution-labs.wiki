@@ -8,7 +8,7 @@
  - ~~Need to get require-dir plugin~~
 - ~~Gulp newer~~
 - ~~Bower test setup~~, still need to setup rest of bower dependencies
-- Customize Supercollider template
+- ~~Customize Supercollider template~~
 - Make sure partial setup still work (like in current evolution setup)
 - MD partial helper is not working, need to fix or find a solution for it
 - Test scripts that run with GULP (maybe later)
