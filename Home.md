@@ -10,7 +10,7 @@
 - ~~Bower test setup~~, still need to setup rest of bower dependencies
 - ~~Customize Supercollider template~~
 - Make sure partial setup still work (like in current evolution setup)
-- MD partial helper is not working, need to fix or find a solution for it
+- ~~MD partial helper is not working, need to fix or find a solution for it~~ - handlebars partials with markdown blocks
 - Test scripts that run with GULP (maybe later)
 - Linting stuff (SCSS+JS)
 - See if there are any other useful handlebars helpers needed
