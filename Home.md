@@ -20,6 +20,8 @@
 ##### Goal end of week September 23rd
 ***
 - Create plan to convert current evolution to new environment
+- Fix sourcing of ASSETS with the panini root
+
 
 ##### Goal end of week September 30th
 ***
