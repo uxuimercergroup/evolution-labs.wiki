@@ -22,6 +22,7 @@
 - Create plan to convert current evolution to new environment
 - Fix sourcing of ASSETS with the panini root
  - Move/change folder content to docs folder name and put that folder (docs) inside of pages
+- Change file extensions from .hbs to .html to be consistent
 
 
 ##### Goal end of week September 30th
