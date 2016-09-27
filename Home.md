@@ -23,6 +23,7 @@
 - ~~Fix sourcing of ASSETS with the panini root~~
  - ~~Move/change folder content to docs folder name and put that folder (docs) inside of pages~~
 - Change file extensions from .hbs to .html to be consistent
+- Double check changing DATA (YAML) that it correctly changes on the page.
 
 
 ##### Goal end of week September 30th
