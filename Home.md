@@ -23,7 +23,7 @@
 - ~~Fix sourcing of ASSETS with the panini root~~
  - ~~Move/change folder content to docs folder name and put that folder (docs) inside of pages~~
 - ~~Change file extensions from .hbs to .html to be consistent~~
-- Double check changing DATA (YAML) that it correctly changes on the page.
+- ~~Double check changing DATA (YAML) that it correctly changes on the page.~~
 - Are we going to remove support for IE9? Are we moving to IE 11+ for browser testing reqs for IE?
 
 ##### Goal end of week September 30th
