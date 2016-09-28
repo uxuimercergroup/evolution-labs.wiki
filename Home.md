@@ -28,5 +28,13 @@
 - Test scripts that run with GULP (maybe later)
 - Get a test of search working on the site
 
+- Helpers
+ - Sort helper
+ - Add math helper for adding one to @index
+ - lowercase
+ - hyphenate
+  - Maybe use just dashcase
+ - Tile case 
+
 ##### Goal end of week September 30th
 ***
