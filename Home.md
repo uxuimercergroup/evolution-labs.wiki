@@ -29,12 +29,11 @@
 - Get a test of search working on the site
 
 - Helpers
- - Sort helper
- - Add math helper for adding one to @index
- - lowercase
- - hyphenate
-   - Maybe use just dashcase
- - Tile case 
+ - ~~Sort helper - GONE~~
+ - ~~Add math helper for adding one to @index - YES~~
+ - ~~lowercase - YES~~
+ - ~~hyphenate - YES~~
+ - ~~Tile case - GONE~~
 
 ##### Goal end of week September 30th
 ***
