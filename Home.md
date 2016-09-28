@@ -9,13 +9,11 @@
 - ~~Gulp newer~~
 - ~~Bower test setup~~, still need to setup rest of bower dependencies
 - ~~Customize Supercollider template~~
-- Make sure partial setup still work (like in current evolution setup)
 - ~~MD partial helper is not working, need to fix or find a solution for it~~ - handlebars partials with markdown blocks
-- Test scripts that run with GULP (maybe later)
 - ~~Linting stuff (SCSS+JS)~~
 - ~~See if there are any other useful handlebars helpers needed~~
 - ~~Research how sourcemaps work~~
-- Gulp debug
+
 
 ##### Goal end of week September 23rd
 ***
@@ -25,6 +23,10 @@
 - ~~Change file extensions from .hbs to .html to be consistent~~
 - ~~Double check changing DATA (YAML) that it correctly changes on the page.~~
 - Are we going to remove support for IE9? Are we moving to IE 11+ for browser testing reqs for IE?
+- Gulp debug
+- Make sure partial setup still work (like in current evolution setup)
+- Test scripts that run with GULP (maybe later)
+- Get a test of search working on the site
 
 ##### Goal end of week September 30th
 ***
