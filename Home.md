@@ -33,7 +33,7 @@
  - Add math helper for adding one to @index
  - lowercase
  - hyphenate
-  - Maybe use just dashcase
+   - Maybe use just dashcase
  - Tile case 
 
 ##### Goal end of week September 30th
