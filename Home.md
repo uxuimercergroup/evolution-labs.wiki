@@ -24,9 +24,9 @@
 - ~~Double check changing DATA (YAML) that it correctly changes on the page.~~
 - Are we going to remove support for IE9? Are we moving to IE 11+ for browser testing reqs for IE?
 - Gulp debug
-- Make sure partial setup still work (like in current evolution setup)
+- ~~Make sure partial setup still work (like in current evolution setup)~~ - partials will be used for evolution-patterns but evolution documentation will use static code examples in markdown files.
 - Test scripts that run with GULP (maybe later)
-- Get a test of search working on the site
+- ~~Get a test of search working on the site~~
 
 - Helpers
  - ~~Sort helper - GONE~~
